@@ -1,2 +1,7 @@
-# privacy-policies
-Public privacy policies for apps by Omar Belcaid
+# App Privacy Policies
+
+Public privacy policies for apps published by Omar Belcaid.
+
+## Policies
+
+- [Tower Stack](docs/tower-stack.md)
